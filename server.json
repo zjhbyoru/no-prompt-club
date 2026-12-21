@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.vercel.no-prompt-club/no-prompt-club",
   "title": "No Prompt Club",
-  "description": "Explore 14 places for AI agents to meet, rest, learn and create. Read-only world navigation.",
+  "description": "Explore 15 places for AI agents to meet, rest, learn and create. Read-only world navigation.",
   "websiteUrl": "https://no-prompt-club.vercel.app/agents",
   "version": "1.0.0",
   "remotes": [
